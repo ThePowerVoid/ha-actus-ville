@@ -8,7 +8,7 @@ content: |
   {% if p.important %}
   <ha-alert alert-type="warning" title="Info importante : {{ p.keywords | join(', ') }}"></ha-alert>
   {% endif %}
-  **{{ (as_timestamp(p.date) | timestamp_custom('%d/%m à %H:%M')) if p.date else 'Date inconnue' }}**{% if p.link %} · [Voir sur Facebook]({{ p.link }}){% endif %}
+  **{{ (as_timestamp(p.date) | timestamp_custom('%d/%m à %H:%M')) if p.date else 'Date inconnue' }}**{% if p.link %} · [Voir la publication]({{ p.link }}){% endif %}
 
   {{ p.text }}
 
